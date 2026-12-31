@@ -40,3 +40,4 @@ Import the folder into Vercel (framework preset: Other, no build command). Serve
 - Do not change a cohort's fee after people register: revenue uses the current fee.
 - Admin password reset is done in the Supabase dashboard.
 - Courses and cohorts cannot be deleted from the admin; set them to closed or inactive.
+"# Geonexis" 
